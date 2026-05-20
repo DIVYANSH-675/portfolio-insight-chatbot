@@ -1,0 +1,6 @@
+# Financial Chatbot API - Requirements
+flask>=2.0.0
+pandas>=1.3.0
+numpy>=1.20.0
+openai>=1.0.0  # Optional: for OpenAI support
+python-dotenv>=1.0.0
